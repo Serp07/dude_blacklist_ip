@@ -6205,6 +6205,7 @@ add list=Dude_blacklist address=52.81.185.227
 add list=Dude_blacklist address=52.81.188.36
 add list=Dude_blacklist address=52.81.189.14
 add list=Dude_blacklist address=52.81.189.21
+add list=Dude_blacklist address=52.81.190.255
 add list=Dude_blacklist address=52.81.191.13
 add list=Dude_blacklist address=52.81.192.139
 add list=Dude_blacklist address=52.81.199.35
@@ -6948,6 +6949,7 @@ add list=Dude_blacklist address=71.136.66.125
 add list=Dude_blacklist address=71.136.66.171
 add list=Dude_blacklist address=71.136.66.207
 add list=Dude_blacklist address=71.136.68.249
+add list=Dude_blacklist address=71.136.69.108
 add list=Dude_blacklist address=71.136.74.45
 add list=Dude_blacklist address=71.136.75.244
 add list=Dude_blacklist address=71.136.77.66
