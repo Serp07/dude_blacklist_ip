@@ -6190,6 +6190,7 @@ add list=Dude_blacklist address=52.80.87.117
 add list=Dude_blacklist address=52.80.87.133
 add list=Dude_blacklist address=52.80.87.183
 add list=Dude_blacklist address=52.80.9.43
+add list=Dude_blacklist address=52.80.90.49
 add list=Dude_blacklist address=52.80.98.143
 add list=Dude_blacklist address=52.81.10.56
 add list=Dude_blacklist address=52.81.100.88
