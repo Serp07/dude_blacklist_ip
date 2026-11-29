@@ -6965,6 +6965,7 @@ add list=Dude_blacklist address=71.136.66.125
 add list=Dude_blacklist address=71.136.66.171
 add list=Dude_blacklist address=71.136.66.207
 add list=Dude_blacklist address=71.136.68.249
+add list=Dude_blacklist address=71.136.68.6
 add list=Dude_blacklist address=71.136.69.108
 add list=Dude_blacklist address=71.136.74.45
 add list=Dude_blacklist address=71.136.75.244
