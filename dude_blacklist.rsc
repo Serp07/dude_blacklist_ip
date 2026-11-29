@@ -653,6 +653,7 @@ add list=Dude_blacklist address=119.188.182.154
 add list=Dude_blacklist address=119.252.136.139
 add list=Dude_blacklist address=119.39.119.2
 add list=Dude_blacklist address=119.39.142.193
+add list=Dude_blacklist address=119.52.216.128
 add list=Dude_blacklist address=119.52.228.226
 add list=Dude_blacklist address=119.8.237.101
 add list=Dude_blacklist address=119.81.4.35
