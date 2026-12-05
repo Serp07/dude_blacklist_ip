@@ -5346,6 +5346,7 @@ add list=Dude_blacklist address=43.129.37.205
 add list=Dude_blacklist address=43.129.57.32
 add list=Dude_blacklist address=43.130.70.156
 add list=Dude_blacklist address=43.131.60.151
+add list=Dude_blacklist address=43.133.101.173
 add list=Dude_blacklist address=43.133.132.168
 add list=Dude_blacklist address=43.133.167.75
 add list=Dude_blacklist address=43.134.41.39
@@ -6310,6 +6311,7 @@ add list=Dude_blacklist address=52.80.237.22
 add list=Dude_blacklist address=52.80.238.116
 add list=Dude_blacklist address=52.80.24.106
 add list=Dude_blacklist address=52.80.24.190
+add list=Dude_blacklist address=52.80.24.78
 add list=Dude_blacklist address=52.80.24.82
 add list=Dude_blacklist address=52.80.30.244
 add list=Dude_blacklist address=52.80.50.175
@@ -6403,6 +6405,7 @@ add list=Dude_blacklist address=52.81.80.239
 add list=Dude_blacklist address=52.81.82.32
 add list=Dude_blacklist address=52.81.83.178
 add list=Dude_blacklist address=52.81.86.113
+add list=Dude_blacklist address=52.81.86.139
 add list=Dude_blacklist address=52.81.86.36
 add list=Dude_blacklist address=52.81.88.185
 add list=Dude_blacklist address=52.81.89.107
