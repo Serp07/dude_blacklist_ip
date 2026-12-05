@@ -1980,6 +1980,7 @@ add list=Dude_blacklist address=162.216.149.23
 add list=Dude_blacklist address=162.216.149.3
 add list=Dude_blacklist address=162.216.149.59
 add list=Dude_blacklist address=162.216.150.137
+add list=Dude_blacklist address=162.216.150.147
 add list=Dude_blacklist address=162.216.150.189
 add list=Dude_blacklist address=162.216.150.21
 add list=Dude_blacklist address=162.216.150.240
@@ -4511,6 +4512,7 @@ add list=Dude_blacklist address=23.236.66.128
 add list=Dude_blacklist address=23.236.70.248
 add list=Dude_blacklist address=23.236.96.37
 add list=Dude_blacklist address=23.239.11.64
+add list=Dude_blacklist address=23.248.165.87
 add list=Dude_blacklist address=23.248.166.39
 add list=Dude_blacklist address=23.248.180.37
 add list=Dude_blacklist address=23.248.181.39
