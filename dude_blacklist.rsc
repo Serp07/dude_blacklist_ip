@@ -7370,6 +7370,7 @@ add list=Dude_blacklist address=71.136.108.196
 add list=Dude_blacklist address=71.136.110.137
 add list=Dude_blacklist address=71.136.112.65
 add list=Dude_blacklist address=71.136.112.74
+add list=Dude_blacklist address=71.136.113.65
 add list=Dude_blacklist address=71.136.115.236
 add list=Dude_blacklist address=71.136.115.253
 add list=Dude_blacklist address=71.136.116.203
