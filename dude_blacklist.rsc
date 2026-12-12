@@ -984,6 +984,7 @@ add list=Dude_blacklist address=13.220.133.184
 add list=Dude_blacklist address=13.220.184.168
 add list=Dude_blacklist address=13.220.22.35
 add list=Dude_blacklist address=13.220.222.93
+add list=Dude_blacklist address=13.220.58.1
 add list=Dude_blacklist address=13.221.125.95
 add list=Dude_blacklist address=13.221.189.92
 add list=Dude_blacklist address=13.221.255.158
@@ -4046,6 +4047,7 @@ add list=Dude_blacklist address=20.65.219.167
 add list=Dude_blacklist address=20.65.219.69
 add list=Dude_blacklist address=20.80.104.29
 add list=Dude_blacklist address=20.80.105.83
+add list=Dude_blacklist address=20.80.109.57
 add list=Dude_blacklist address=20.80.72.204
 add list=Dude_blacklist address=20.80.74.24
 add list=Dude_blacklist address=20.80.75.95
@@ -5970,9 +5972,11 @@ add list=Dude_blacklist address=47.74.44.18
 add list=Dude_blacklist address=47.74.60.48
 add list=Dude_blacklist address=47.77.220.169
 add list=Dude_blacklist address=47.77.228.10
+add list=Dude_blacklist address=47.83.103.66
 add list=Dude_blacklist address=47.83.117.96
 add list=Dude_blacklist address=47.83.34.147
 add list=Dude_blacklist address=47.84.111.212
+add list=Dude_blacklist address=47.84.137.3
 add list=Dude_blacklist address=47.84.142.19
 add list=Dude_blacklist address=47.84.180.235
 add list=Dude_blacklist address=47.86.17.240
@@ -7367,6 +7371,7 @@ add list=Dude_blacklist address=71.136.115.236
 add list=Dude_blacklist address=71.136.115.253
 add list=Dude_blacklist address=71.136.116.203
 add list=Dude_blacklist address=71.136.117.163
+add list=Dude_blacklist address=71.136.117.180
 add list=Dude_blacklist address=71.136.122.229
 add list=Dude_blacklist address=71.136.122.64
 add list=Dude_blacklist address=71.136.123.54
@@ -8105,6 +8110,7 @@ add list=Dude_blacklist address=98.88.20.7
 add list=Dude_blacklist address=98.88.35.167
 add list=Dude_blacklist address=98.89.36.82
 add list=Dude_blacklist address=98.89.45.198
+add list=Dude_blacklist address=98.90.197.11
 add list=Dude_blacklist address=98.91.192.18
 add list=Dude_blacklist address=98.91.202.190
 add list=Dude_blacklist address=98.91.230.190
