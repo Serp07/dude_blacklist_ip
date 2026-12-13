@@ -7480,6 +7480,7 @@ add list=Dude_blacklist address=74.235.100.212
 add list=Dude_blacklist address=74.235.121.80
 add list=Dude_blacklist address=74.235.122.210
 add list=Dude_blacklist address=74.249.177.110
+add list=Dude_blacklist address=74.249.178.67
 add list=Dude_blacklist address=74.249.192.21
 add list=Dude_blacklist address=74.249.192.232
 add list=Dude_blacklist address=74.249.197.34
