@@ -6801,6 +6801,7 @@ add list=Dude_blacklist address=52.80.43.186
 add list=Dude_blacklist address=52.80.44.32
 add list=Dude_blacklist address=52.80.45.93
 add list=Dude_blacklist address=52.80.50.175
+add list=Dude_blacklist address=52.80.55.219
 add list=Dude_blacklist address=52.80.6.220
 add list=Dude_blacklist address=52.80.65.139
 add list=Dude_blacklist address=52.80.65.213
