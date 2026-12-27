@@ -8527,6 +8527,7 @@ add list=Dude_blacklist address=91.196.70.218
 add list=Dude_blacklist address=91.197.70.91
 add list=Dude_blacklist address=91.199.147.123
 add list=Dude_blacklist address=91.201.65.50
+add list=Dude_blacklist address=91.201.67.162
 add list=Dude_blacklist address=91.201.67.21
 add list=Dude_blacklist address=91.201.67.78
 add list=Dude_blacklist address=91.203.145.198
