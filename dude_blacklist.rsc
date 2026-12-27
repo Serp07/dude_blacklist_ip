@@ -7002,6 +7002,7 @@ add list=Dude_blacklist address=52.81.71.52
 add list=Dude_blacklist address=52.81.72.198
 add list=Dude_blacklist address=52.81.74.46
 add list=Dude_blacklist address=52.81.74.54
+add list=Dude_blacklist address=52.81.75.39
 add list=Dude_blacklist address=52.81.76.145
 add list=Dude_blacklist address=52.81.78.221
 add list=Dude_blacklist address=52.81.78.30
