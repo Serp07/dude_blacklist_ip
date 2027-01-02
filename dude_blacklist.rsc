@@ -7367,6 +7367,7 @@ add list=Dude_blacklist address=54.223.162.62
 add list=Dude_blacklist address=54.223.168.175
 add list=Dude_blacklist address=54.223.169.179
 add list=Dude_blacklist address=54.223.170.214
+add list=Dude_blacklist address=54.223.178.213
 add list=Dude_blacklist address=54.223.180.85
 add list=Dude_blacklist address=54.223.184.114
 add list=Dude_blacklist address=54.223.187.124
